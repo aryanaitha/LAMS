@@ -11,7 +11,6 @@
 ## 🎯 Project Overview
 
 LAMS digitizes and unifies the end-to-end statutory land acquisition workflow under the **Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 (RFCTLARR Act 2013)**.
-
 Designed to eliminate inter-departmental latency, curb project cost overruns, and guarantee transparent, equitable rehabilitation, LAMS links high-resolution satellite remote sensing with cadastral parcel registries, statutory timeline tracking, and direct benefit compensation disbursements.
 
 
